@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radiopaedia Case Viewer</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        .header-text {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .iframe-container {
+            width: 100%;
+            height: 800px;
+            margin: 30px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .footer-text {
+            color: #555;
+            line-height: 1.6;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Radiopaedia Case Viewer Demo</h1>
+        
+        <div class="header-text">
+            <p>This is a demonstration page showing how Radiopaedia cases can be embedded within external websites or applications. The iframe below contains a live Radiopaedia study viewer that allows full interaction with the imaging study.</p>
+            <p>Users can scroll through images, adjust window/level settings, and access all standard PACS viewer functionality directly within the embedded frame.</p>
+        </div>
+        
+        <div class="iframe-container">
+            <iframe 
+                src="https://radiopaedia.org/cases/198917/studies/156493"
+                allowfullscreen
+                title="Radiopaedia Case Study Viewer">
+            </iframe>
+        </div>
+        
+        <div class="footer-text">
+            <p>The embedded viewer provides seamless access to medical imaging studies while maintaining the full functionality of the Radiopaedia platform. This approach is particularly useful for educational presentations, case discussions, or integration into learning management systems.</p>
+            <p>For more information about embedding Radiopaedia cases, visit <a href="https://radiopaedia.org">Radiopaedia.org</a>.</p>
+        </div>
+    </div>
+</body>
+</html>
